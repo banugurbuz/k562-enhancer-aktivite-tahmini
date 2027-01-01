@@ -6,3 +6,6 @@ __pycache__/
 data/raw/
 data/processed/
 checkpoints/
+
+models/
+*.pth
